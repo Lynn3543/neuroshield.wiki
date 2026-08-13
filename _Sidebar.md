@@ -1,6 +1,6 @@
 [Home](https://github.com/Lynn3543/neuroshield/wiki)
 
-[📄 Project Overview](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)
+[📄 Project Overview](https://github.com/Lynn3543/neuroshield/wiki/📄--Project-Overview)
 
 [2. 🧠 NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/2.-NeuroShield)
 
