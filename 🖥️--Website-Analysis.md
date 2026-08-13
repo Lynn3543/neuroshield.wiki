@@ -20,29 +20,18 @@ Based on this analysis, recurring features and design patterns were identified a
 
 ## Identified Key Features
 
-**1. Hero Panel:** title, short description, key claim and authors
-
-**2. Quick access Panel:** direct links to paper, code, dataset, model or review
-
-**3. Key contributions:** concise presentation of the main contributions
-
-**4. Overview:** high-level visual or video-based explanation
-
-**5. Problem / Motivation:** research gap and limitations of existing approaches
-
-**6. Method / Model:** architecture and concise explanation of the proposed approach
-
-**7. Processing pipeline:** isual representation of the processing workflow
-
-**8. Example / Demo:** concrete examples of inputs and outputs
-
-**9. Evaluation / Benchmark:** metrics, tables, and comparisons with baselines
-
-**10. Results / Key Findings:** summarized findings and visualizations
-
-**11. Usage:** code examples, setup instructions, or model usage
-
-**12. Further Resources:** paper, poster, citation, and other project resources
+1. **Hero Panel:** title, short description, key claim and authors
+2. **Quick access Panel:** direct links to paper, code, dataset, model or review
+3. **Key contributions:** concise presentation of the main contributions
+4. **Overview:** high-level visual or video-based explanation
+5. **Problem / Motivation:** research gap and limitations of existing approaches
+6. **Method / Model:** architecture and concise explanation of the proposed approach
+7. **Processing pipeline:** isual representation of the processing workflow
+8. **Example / Demo:** concrete examples of inputs and outputs
+9. **Evaluation / Benchmark:** metrics, tables, and comparisons with baselines
+10. **Results / Key Findings:** summarized findings and visualizations
+11. **Usage:** code examples, setup instructions, or model usage
+12. **Further Resources:** paper, poster, citation, and other project resources
 
 
 ## Implications for NeuroShield
