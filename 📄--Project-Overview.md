@@ -6,7 +6,7 @@ The academic project website complements the paper by presenting the research in
 
 ## Project Goal
 
-The goal of this project was to design and implement a professional academic project website that communicates the NeuroShield research clearly and accessibly to a scientific audience.
+The goal of this project was to design and implement the official academic project website for NeuroShield.
 
 ## Requirements
 
