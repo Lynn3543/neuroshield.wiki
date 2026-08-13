@@ -10,4 +10,18 @@ The goal of this project was to design and implement a professional academic pro
 
 ## Requirements
 
+The website was designed to provide a professional and structured presentation of NeuroShield for a scientific audience. The main requirements included clear communication of the model and its evaluation results, a responsive design across different devices, and direct access to relevant resources such as the paper and source code.
+
 ## Workflow
+
+The project followed a structured development process consisting of five main steps:
+
+**1. Website Analysis:** Existing academic project websites were analyzed to examine how comparable research projects and models are presented online.
+
+**2. Feature Identification:** Recurring features and design patterns were identified across the analyzed websites to derive relevant elements for the NeuroShield project page.
+
+**3. Paper Analysis:** The NeuroShield paper was analyzed to identify and select the scientific content most relevant for presentation on the website.
+
+**4. Design:** The identified features and selected NeuroShield content were combined to develop the structure and visual design of the project page.
+
+**5. Implementation:** The resulting design was implemented as a responsive academic project website and iteratively refined during development.
