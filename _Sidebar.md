@@ -2,7 +2,7 @@
 
 [📄 Project Overview](https://github.com/Lynn3543/neuroshield/wiki/📄--Project-Overview)
 
-[2. 🧠 NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/2.-NeuroShield)
+[🧠 NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/🧠--NeuroShield)
 
 [🖥️ Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/🖥%EF%B8%8F--Website-Analysis)
 
