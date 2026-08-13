@@ -1,4 +1,4 @@
-## Motivation
+# Motivation
 
 ## Project Goal
 
