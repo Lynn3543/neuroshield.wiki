@@ -8,4 +8,4 @@
 
 [💡 Design Process](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)
 
-[5. 🧮 Implementation](https://github.com/Lynn3543/neuroshield/wiki/5.-Implementation)
+[🧮 Implementation](https://github.com/Lynn3543/neuroshield/wiki/🧮--Implementation)
