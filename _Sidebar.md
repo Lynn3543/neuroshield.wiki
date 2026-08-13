@@ -4,7 +4,7 @@
 
 [2. 🧠 NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/2.-NeuroShield)
 
-[3. 🖥️ Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/3.-Website-Analysis)
+[🖥️ Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/🖥%EF%B8%8F--Website-Analysis)
 
 [💡 Design Process](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)
 
