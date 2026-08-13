@@ -6,6 +6,6 @@
 
 [3. 🖥️ Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/3.-Website-Analysis)
 
-[4. 💡 Design Process](https://github.com/Lynn3543/neuroshield/wiki/4.-Design-Process)
+[💡 Design Process](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)
 
 [5. 🧮 Implementation](https://github.com/Lynn3543/neuroshield/wiki/5.-Implementation)
