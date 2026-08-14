@@ -26,6 +26,8 @@ The interactive electrode visualization was adapted from an open-source Plotly i
 
 Plotly provides the interactive 3D representation, allowing users to rotate and inspect the spatial distribution of electrode positions. The surrounding JavaScript processes the channel data and assigns the electrode positions to their corresponding groups for visualization.
 
+<img width="400" height="447" alt="Electrodes" src="https://github.com/user-attachments/assets/957a4fd0-32aa-46d8-99e7-8b98e761ddfc" />
+
 ## Implementation Challenges 
 
 ## Responsive and Cross-Device Testing
