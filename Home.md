@@ -15,8 +15,8 @@ final website.
 
 ## Wiki Contents
 
-- 📄 **[Project Overview](Project-Overview)** – Project motivation, goals, requirements, and development workflow
-- 🧠 **[NeuroShield](NeuroShield)** – Background, approach, architecture, and evaluation of the NeuroShield model
-- 🖥️ **[Website Analysis](Website-Analysis)** – Analysis of existing academic project pages and identified design patterns
-- 💡 **[Design Process](Design-Process)** – Content selection, initial concept, design decisions, and iterative refinement
-- 🧱 **[Implementation](Implementation)** – Technical implementation, key components, responsive testing, and deployment
+- 📄 **[Project Overview](https://github.com/Lynn3543/neuroshield/wiki/📄--Project-Overview)** – Project motivation, goals, requirements, and development workflow
+- 🧠 **[NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/🧠--NeuroShield)** – Background, approach, architecture, and evaluation of the NeuroShield model
+- 🖥️ **[Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/🖥%EF%B8%8F--Website-Analysis)** – Analysis of existing academic project pages and identified design patterns
+- 💡 **[Design Process](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)** – Content selection, initial concept, design decisions, and iterative refinement
+- 🧱 **[Implementation](https://github.com/Lynn3543/neuroshield/wiki/🧮--Implementation)** – Technical implementation, key components, responsive testing, and deployment
