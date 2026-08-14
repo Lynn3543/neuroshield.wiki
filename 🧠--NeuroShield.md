@@ -22,6 +22,8 @@ After fine-tuning, NeuroShield reduces the Equal Error Rate (EER) by 0.44–8.06
 
 ## Resources 
 
-- 📄 Paper: [NeuroShield: A Device-Agnostic Foundation Model for EEG Authentication](https://arxiv.org/abs/2606.20673)
-- 💻 Source Code / Model: [NeuroShield GitHub Repository](https://github.com/kit-ps/NeuroShield-FM)
-- 🌐 Academic Project Page: [NeuroShield Project Website](https://lynn3543.github.io/neuroshield/)
+- 📄 **[NeuroShield Paper](https://arxiv.org/abs/2606.20673)**
+- 💻 **[NeuroShield Model Repository](https://github.com/kit-ps/NeuroShield-FM)**
+- 🌐 **[NeuroShield Project Website](https://lynn3543.github.io/neuroshield/)**
+
+
