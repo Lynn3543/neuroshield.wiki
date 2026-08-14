@@ -13,11 +13,18 @@ The processing pipeline was implemented as a sequence of individual stages combi
 
 <img width="400" height="442" alt="Processing Pipeline" src="https://github.com/user-attachments/assets/3ed8d05d-f177-4d60-b5b9-d878700081d9" />
 
-
-
 **Evaluation Carousel**
 
+The evaluation results were integrated into an interactive carousel that allows multiple figures and benchmark results to be presented within a compact section of the page. JavaScript controls the navigation between the individual evaluation items, while the surrounding layout adapts the figures and descriptions to different screen sizes.
 
+<img width="400" height="385" alt="Evaluation carousel" src="https://github.com/user-attachments/assets/2ce72046-6261-412d-a727-5718381ccf28" />
+
+
+**Interactive 3D Electrode Visualization**
+
+The interactive electrode visualization was adapted from an open-source Plotly implementation used by the [REVE project page](https://brain-bzh.github.io/reve/). The visualization was modified for NeuroShield by integrating the corresponding EEG electrode data and adapting the grouping of channels to the datasets used for foundation training and downstream evaluation.
+
+Plotly provides the interactive 3D representation, allowing users to rotate and inspect the spatial distribution of electrode positions. The surrounding JavaScript processes the channel data and assigns the electrode positions to their corresponding groups for visualization.
 
 ## Implementation Challenges 
 
