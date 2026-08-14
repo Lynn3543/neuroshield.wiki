@@ -38,6 +38,9 @@ Identified layout issues, including the positioning of navigation elements and t
 
 The final result is a responsive and [interactive academic project page for NeuroShield](https://lynn3543.github.io/neuroshield/) that combines the selected scientific content with visual and interactive components. The website provides an overview of the model and its architecture, presents the processing pipeline and evaluation results, visualizes EEG electrode configurations, and provides direct access to the paper, model resources, and citation information.
 
+<img width="1702" height="400" alt="website" src="https://github.com/user-attachments/assets/c9a37995-fbd3-40da-a36a-93eeeb4751fc" />
+
+
 ## Deployment
 
 The final website was deployed using GitHub Pages directly from the project repository. Since the project is implemented as a static website, no additional server-side infrastructure or build process is required. Updates pushed to the deployed branch can therefore be reflected directly on the publicly accessible project page.
