@@ -37,4 +37,5 @@ Based on this analysis, recurring features and design patterns were identified a
 ## Implications for NeuroShield
 
 The analysis showed that academic project websites commonly combine concise textual explanations with visual representations of the research and direct access to relevant resources. Based on these findings, the identified features served as a foundation for determining the content and structure of the NeuroShield project page.
+
 Features particularly relevant to NeuroShield included a clear project overview, quick access to research resources, a visual representation of the model architecture and processing pipeline, presentation of evaluation results, and usage information. Since differences in EEG channel layouts across datasets are an important aspect of NeuroShield, an interactive visualization of electrode positions was considered particularly suitable for illustrating these differences. The final selection and arrangement of these components was further refined during the subsequent design process.
