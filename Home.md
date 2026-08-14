@@ -1,6 +1,4 @@
 # Welcome to the academic project website wiki of NeuroShield!
- # NeuroShield Academic Project Website
-
 
 This wiki documents the development of the academic project page for
 **NeuroShield: A Device-Agnostic Foundation Model for EEG Authentication**.
