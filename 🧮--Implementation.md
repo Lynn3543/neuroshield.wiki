@@ -34,6 +34,13 @@ During implementation, the responsive behavior of the website was manually teste
 
 Identified layout issues, including the positioning of navigation elements and the presentation of the processing pipeline on smaller screens, were addressed through iterative CSS adjustments. The website was repeatedly tested after these modifications to verify its responsive behavior across the considered device types.
 
+The More Works dropdown was tested across the considered device types to verify its responsive behavior.
+
+| Desktop | Tablet | Mobile |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/e6c0fc25-d9ea-4ef1-b3bf-6cddc988ae71" width="380" alt="More Works dropdown on desktop"> | <img src="https://github.com/user-attachments/assets/aad4e150-4ced-40bc-b877-7ecac95d35f6" width="380" alt="More Works dropdown on tablet"> | <img src="https://github.com/user-attachments/assets/40983567-55f2-414c-bcf8-02671600bdcb" width="220" alt="More Works dropdown on mobile"> |
+
+
 ## Final Website
 
 The final result is a responsive and [interactive academic project page for NeuroShield](https://lynn3543.github.io/neuroshield/) that combines the selected scientific content with visual and interactive components. The website provides an overview of the model and its architecture, presents the processing pipeline and evaluation results, visualizes EEG electrode configurations, and provides direct access to the paper, model resources, and citation information.
