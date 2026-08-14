@@ -28,12 +28,22 @@ Plotly provides the interactive 3D representation, allowing users to rotate and 
 
 <img width="400" height="447" alt="Electrodes" src="https://github.com/user-attachments/assets/957a4fd0-32aa-46d8-99e7-8b98e761ddfc" />
 
-## Implementation Challenges 
-
 ## Responsive and Cross-Device Testing
+
+During implementation, the responsive behavior of the website was manually tested across different device types and screen sizes, including desktop/laptop, tablet, and mobile devices. The testing focused on the correct presentation and functionality of the individual website components rather than on a formal usability evaluation.
+
+Identified layout issues, including the positioning of navigation elements and the presentation of the processing pipeline on smaller screens, were addressed through iterative CSS adjustments. The website was repeatedly tested after these modifications to verify its responsive behavior across the considered device types.
 
 ## Final Website
 
+The final result is a responsive and [interactive academic project page for NeuroShield](https://lynn3543.github.io/neuroshield/) that combines the selected scientific content with visual and interactive components. The website provides an overview of the model and its architecture, presents the processing pipeline and evaluation results, visualizes EEG electrode configurations, and provides direct access to the paper, model resources, and citation information.
+
 ## Deployment
 
+The final website was deployed using GitHub Pages directly from the project repository. Since the project is implemented as a static website, no additional server-side infrastructure or build process is required. Updates pushed to the deployed branch can therefore be reflected directly on the publicly accessible project page.
+
 ## Limitations
+
+The project focused primarily on the design, implementation, and responsive functionality of the academic project page. While the website was manually tested across different devices, no formal usability study with external participants was conducted. Accessibility was also not evaluated systematically and represents an area for potential future improvement.
+
+As the NeuroShield research project develops further, the website can additionally be updated with new publication information, results, resources, or model releases.
