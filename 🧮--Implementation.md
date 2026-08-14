@@ -13,6 +13,8 @@ The processing pipeline was implemented as a sequence of individual stages combi
 
 <img width="400" height="442" alt="Processing Pipeline" src="https://github.com/user-attachments/assets/3ed8d05d-f177-4d60-b5b9-d878700081d9" />
 
+
+
 **Evaluation Carousel**
 
 
