@@ -7,20 +7,20 @@ The website was implemented using HTML for the content and page structure, Bulma
 
 ## Implementation of Key Components 
 
-**Processing Pipeline**
+### Processing Pipeline
 
 The processing pipeline was implemented as a sequence of individual stages combining concise textual explanations with visual elements. The layout was adapted to display the processing steps as a connected workflow while remaining readable across different screen sizes.
 
 <img width="400" height="442" alt="Processing Pipeline" src="https://github.com/user-attachments/assets/3ed8d05d-f177-4d60-b5b9-d878700081d9" />
 
-**Evaluation Carousel**
+### Evaluation Carousel
 
 The evaluation results were integrated into an interactive carousel that allows multiple figures and benchmark results to be presented within a compact section of the page. JavaScript controls the navigation between the individual evaluation items, while the surrounding layout adapts the figures and descriptions to different screen sizes.
 
 <img width="400" height="385" alt="Evaluation carousel" src="https://github.com/user-attachments/assets/2ce72046-6261-412d-a727-5718381ccf28" />
 
 
-**Interactive 3D Electrode Visualization**
+### Interactive 3D Electrode Visualization
 
 The interactive electrode visualization was adapted from an open-source Plotly implementation used by the [REVE project page](https://brain-bzh.github.io/reve/). The visualization was modified for NeuroShield by integrating the corresponding EEG electrode data and adapting the grouping of channels to the datasets used for foundation training and downstream evaluation.
 
