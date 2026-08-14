@@ -1,4 +1,4 @@
-[Home](https://github.com/Lynn3543/neuroshield/wiki)
+[Home](https://github.com/Lynn3543/neuroshield/wiki/Welcome-to-the-wiki-of-the-academic-project-website-of-NeuroShield!)
 
 [📄 Project Overview](https://github.com/Lynn3543/neuroshield/wiki/📄--Project-Overview)
 
