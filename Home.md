@@ -1,4 +1,4 @@
-# Welcome to the academic project website wiki of NeuroShield!
+# Welcome to the NeuroShield academic project website wiki!
 
 This wiki documents the development of the academic project page for
 **NeuroShield: A Device-Agnostic Foundation Model for EEG Authentication**.
@@ -19,4 +19,4 @@ final website.
 - 🧠 **[NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/🧠--NeuroShield)** – Background, approach, architecture, and evaluation of the NeuroShield model
 - 🖥️ **[Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/🖥%EF%B8%8F--Website-Analysis)** – Analysis of existing academic project pages and identified design patterns
 - 💡 **[Design Process](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)** – Content selection, initial concept, design decisions, and iterative refinement
-- 🧱 **[Implementation](https://github.com/Lynn3543/neuroshield/wiki/🧮--Implementation)** – Technical implementation, key components, responsive testing, and deployment
+- 🧮 **[Implementation](https://github.com/Lynn3543/neuroshield/wiki/🧮--Implementation)** – Technical implementation, key components, responsive testing, and deployment
