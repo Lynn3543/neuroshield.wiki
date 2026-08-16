@@ -22,18 +22,18 @@ In addition to the revised pipeline, information on EEG electrode configurations
 
 ## Design Decisions
 
-**Responsive Layout**
+### Responsive Layout
 
 A responsive layout was selected to make the project page accessible across desktop, tablet, and mobile devices. This was particularly relevant as the website combines textual content, scientific figures, and interactive components with different spatial requirements.
 
-**Processing Pipeline**
+### Processing Pipeline
 
 The processing pipeline was designed to provide a structured visual representation of the NeuroShield workflow. Breaking the process into individual stages allows users to obtain an overview of the model without relying solely on the more detailed descriptions provided in the paper.
 
-**Interactive Electrode Visualization**
+### Interactive Electrode Visualization
 
 Since NeuroShield is trained and evaluated across datasets with different EEG channel configurations, an interactive 3D visualization of electrode positions was selected to illustrate the varying channel layouts across these datasets.
 
-**Evaluation Carousel**
+### Evaluation Carousel
 
 The evaluation carousel was selected to present multiple benchmark figures within a compact section of the website. This allows users to explore different evaluation results without displaying all figures simultaneously and significantly increasing the length of the page.
