@@ -14,7 +14,7 @@ This enables knowledge learned from large and heterogeneous EEG datasets to be t
 
 <img width="801" alt="architecture overview" src="https://github.com/user-attachments/assets/57b6c05c-06f2-4f90-9a8e-21ceded37b14" />
 
-## Evaluation results 
+## Evaluation Results 
 
 NeuroShield was pretrained on three public EEG datasets comprising 15,762 subjects and 28,116 sessions and subsequently evaluated on two previously unseen downstream datasets.
 
