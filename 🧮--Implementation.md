@@ -38,7 +38,7 @@ The More Works dropdown is shown below as an example of the cross-device testing
 
 | Desktop | Tablet | Mobile |
 |:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/e6c0fc25-d9ea-4ef1-b3bf-6cddc988ae71" width="380" alt="More Works dropdown on desktop"> | <img src="https://github.com/user-attachments/assets/aad4e150-4ced-40bc-b877-7ecac95d35f6" width="380" alt="More Works dropdown on tablet"> | <img src="https://github.com/user-attachments/assets/40983567-55f2-414c-bcf8-02671600bdcb" width="220" alt="More Works dropdown on mobile"> |
+|<img width="380" alt="MoreWorksOnDesktop" src="https://github.com/user-attachments/assets/4dd600aa-1dc4-4374-850b-60922ebd5ebf" /> | <img width="380" alt="MoreWorksOnTablet" src="https://github.com/user-attachments/assets/fa92088f-9b2c-48ce-8887-74960582facc" /> | <img width="220" alt="MoreWorksOnMobile" src="https://github.com/user-attachments/assets/1d7a378d-7324-4843-a7f0-88c75d42b647" /> |
 
 
 ## Final Website
