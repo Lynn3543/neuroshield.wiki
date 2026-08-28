@@ -1,11 +1,13 @@
-[Home](https://github.com/Lynn3543/neuroshield/wiki)
 
-[📄 Project Overview](https://github.com/Lynn3543/neuroshield/wiki/📄--Project-Overview)
 
-[🧠 NeuroShield](https://github.com/Lynn3543/neuroshield/wiki/🧠--NeuroShield)
+[Home](Home)
 
-[🖥️ Website Analysis](https://github.com/Lynn3543/neuroshield/wiki/🖥%EF%B8%8F--Website-Analysis)
+[📄 Project Overview](📄--Project-Overview)
 
-[💡 Design Process](https://github.com/Lynn3543/neuroshield/wiki/💡--Design-Process)
+[🧠 NeuroShield](🧠--NeuroShield)
 
-[🧮 Implementation](https://github.com/Lynn3543/neuroshield/wiki/🧮--Implementation)
+[🖥️ Website Analysis](🖥️--Website-Analysis)
+
+[💡 Design Process](💡--Design-Process)
+
+[🧮 Implementation](🧮--Implementation)
